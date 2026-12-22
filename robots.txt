@@ -3,7 +3,7 @@ Allow: /
 Allow: /logo.png
 Allow: /profile.jpg
 
-Block configs
+
 
 Disallow: /CNAME
 Disallow: /style.css
